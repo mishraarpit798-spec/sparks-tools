@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sparks Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<footer>
+    <p>Developed by Harshit Kumar Mishra</p>
+    <p>Class 12th A | Session 2026–2027</p>
+    <p>© 2026 Sparks Tools. All Rights Reserved.</p>
+</footer>
+<header>
+    <h1>⚡ SPARKS TOOLS</h1>
+    <p>Your Smart Digital Toolkit</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#tools">Tools</a>
+    <a href="#ai-assistant">AI Assistant</a>
+    <a href="#about">About</a>
+</nav>
+<section id="dashboard" class="dashboard">
+
+    <h2>My Dashboard</h2>
+
+    <p class="greeting">Welcome back! Ready to be productive?</p>
+
+    <div class="dashboard-container">
+
+        <div class="dashboard-card">
+            <h3>🛠️</h3>
+            <h2>4</h2>
+            <p>Available Tools</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>✅</h3>
+            <h2 id="taskCount">0</h2>
+            <p>Pending Tasks</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>⏱️</h3>
+            <h2>25 Min</h2>
+            <p>Study Session</p>
+        </div>
+
+        <div class="dashboard-card">
+            <h3>🕒</h3>
+            <h2 id="digitalClock">00:00:00</h2>
+            <p>Current Time</p>
+        </div>
+
+    </div>
+
+<!-- AI STUDY ASSISTANT -->
+
+<section id="ai-assistant" class="tool-section">
+
+    <h2>🤖 AI Study Assistant</h2>
+
+    <p>Ask a question and get study help!</p>
+
+    <textarea
+        id="aiQuestion"
+        placeholder="Type your study question here..."
+    ></textarea>
+
+    <button onclick="askAI()">Ask Assistant</button>
+
+    <div id="aiResponse">
+        Your answer will appear here.
+    </div>
+
+</section>
+</section>
+<section id="home" class="welcome">
+    <h2>Welcome to Sparks Tools</h2>
+    <p>Explore useful digital tools in one place.</p>
+    <a href="#tools" class="explore">Explore Tools</a>
+</section>
+
+<section id="tools">
+    <h2>Our Tools</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>📝 Notes Manager</h3>
+            <p>Write and save your notes.</p>
+            <a href="#notes">Open Tool</a>
+        </div>
+
+        <div class="card">
+            <h3>🧮 Calculator</h3>
+            <p>Perform calculations easily.</p>
+            <a href="#calculator">Open Tool</a>
+        </div>
+
+        <div class="card">
+            <h3>⏱️ Study Timer</h3>
+            <p>Manage your study time.</p>
+            <a href="#timer">Open Tool</a>
+        </div>
+
+        <div class="card">
+            <h3>✅ To-Do List</h3>
+            <p>Organise your daily tasks.</p>
+            <a href="#todo">Open Tool</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="notes" class="tool-section">
+    <h2>Notes Manager</h2>
+    <textarea id="notes" placeholder="Write your notes..."></textarea>
+    <button onclick="saveNotes()">Save Notes</button>
+    <button onclick="clearNotes()">Clear Notes</button>
+    <p id="noteMessage"></p>
+</section>
+
+<section id="calculator" class="tool-section">
+    <h2>Calculator</h2>
+    <input type="number" id="num1" placeholder="First number">
+    <input type="number" id="num2" placeholder="Second number">
+    <button onclick="calculate()">Add</button>
+    <h3 id="result">Result: 0</h3>
+</section>
+
+<section id="timer" class="tool-section">
+    <h2>Study Timer</h2>
+    <h1 id="clock">25:00</h1>
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+</section>
+
+<section id="todo" class="tool-section">
+    <h2>To-Do List</h2>
+    <button onclick="clearAllTasks()">Clear All Tasks</button>
+    <input type="text" id="taskInput" placeholder="Enter your task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+</section>
+
+<section id="about">
+    <h2>About Sparks Tools</h2>
+    <p>A digital toolkit designed to help students improve productivity.</p>
+</section>
+
+<footer>
+    <p>© 2026 Sparks Tools | Class 12 CBSE AI Capstone Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

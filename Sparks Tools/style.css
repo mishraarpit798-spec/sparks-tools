@@ -1,0 +1,289 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4ff;
+    color: #25234a;
+}
+
+header {
+    background: linear-gradient(120deg, #26116d, #7652e8);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #21105b;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.welcome {
+    background: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.welcome h2 {
+    color: #4b2bb5;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    margin-bottom: 25px;
+}
+
+.explore {
+    display: inline-block;
+    background: #6243d6;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+section {
+    padding: 40px 20px;
+}
+
+section h2 {
+    text-align: center;
+    color: #4b2bb5;
+    margin-bottom: 25px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card, .tool-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+    color: #4b2bb5;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card a {
+    display: inline-block;
+    background: #6243d6;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.tool-section {
+    max-width: 700px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    background: #6243d6;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #3d258f;
+}
+
+#clock {
+    color: #4b2bb5;
+    margin: 20px;
+}
+
+#taskList {
+    text-align: left;
+    margin: 15px 30px;
+}
+
+#about {
+    text-align: center;
+    background: white;
+}
+
+#about p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #21105b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+}
+
+/* DASHBOARD DESIGN */
+
+.dashboard {
+    background: #eeecff;
+    text-align: center;
+}
+
+.greeting {
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.dashboard-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.dashboard-card h2 {
+    color: #6243d6;
+    margin-bottom: 8px;
+}
+
+/* AI ASSISTANT DESIGN */
+
+#ai-assistant {
+    background: white;
+    border: 2px solid #ded6ff;
+}
+
+#ai-assistant textarea {
+    min-height: 120px;
+}
+
+#aiResponse {
+    background: #f0edff;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    min-height: 60px;
+    text-align: left;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+#ai-assistant button {
+    font-size: 16px;
+    padding: 13px 25px;
+}
+
+/* FINAL RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 4px;
+        font-size: 14px;
+    }
+
+    section {
+        padding: 25px 12px;
+    }
+
+    .tool-section {
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    .dashboard-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    button {
+        padding: 12px;
+    }
+}
